@@ -15291,7 +15291,7 @@
    "question": "À quoi sert la page « Pièces » ?",
    "reponse": [
     "Elle montre ce qui attend un geste de vous : les factures électroniques de frais reçues et les écarts de comptage de caisse. Vos factures, tickets et paiements n’y sont pas : leur écriture est déjà faite.",
-    "« Créer une charge » fait la charge et son écriture. « Joindre la pièce » l’attache à une écriture ou à une opération de banque. « Classer » la range sans écriture, avec un motif."
+    "« Créer une charge » fait la charge et son écriture. « Joindre à une écriture » ou « Joindre à une opération de banque » l’attache à ce qui est déjà saisi. « Classer sans écriture » la range, avec un motif."
    ],
    "etapes": [],
    "mots": [
@@ -15304,7 +15304,7 @@
    "boutons": [
     "Créer une charge",
     "Joindre la pièce",
-    "Classer"
+    "Classer sans écriture"
    ],
    "fonction": "Comptabilité",
    "regles": [

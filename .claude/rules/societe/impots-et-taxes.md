@@ -44,6 +44,7 @@ Page « Impôts et taxes » : échéances notées par la société ou remises pa
 | E10.5 | `images-module-1d/images-module-10-E10.5-impots-et-taxes`, `images-module-1d/images-module-10-E10.5-impots-et-taxes-cabinet`, `images-module-1d/images-module-10-E10.5-noter-une-echeance` | Impôts et taxes ; Échéances fiscales |
 | F10.12 | `images-module-1d/images-module-10-F10.12-impots-et-taxes-quatrieme-acompte` | Impôts et taxes ; Impôt sur les sociétés 2027 ; Échéances fiscales |
 | F17.20 | `images-module-1d/images-module-17-F17.20-083-impots-et-taxes-troc-multimedia`, `images-module-18/F18.8-F17.20-083-impots-et-taxes`, `images-module-1d/images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia` | Impôts et taxes ; Impôt sur les sociétés 2027 ; Échéances fiscales |
+| N10.12 | `images-module-1d/images-module-10-N10.12-impots-et-taxes-a-estimer`, `images-module-1d/images-module-10-N10.12-estimer-l-impot`, `images-module-1d/images-module-10-N10.12-impots-et-taxes-estimation-enregistree` | Impôts et taxes ; Impôt sur les sociétés 2027 ; Estimer l’impôt sur les sociétés 2027 ; Le calcul ; Historique des estimations ; Échéances fiscales |
 | N17.10 | `images-module-1d/images-module-17-N17.10-impots-et-taxes-depot-note`, `images-module-1d/images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire`, `images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-proprietaire` | Impôts et taxes ; Impôt sur les sociétés 2027 ; Échéances fiscales |
 
 ## Tables

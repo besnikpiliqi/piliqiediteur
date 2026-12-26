@@ -42,6 +42,8 @@ Associés de la société, décisions, dividendes décidés et versés ; les rè
 - Saisir l’écriture
 - Programmer l’approbation des comptes 2027
 - Noter une formalité
+- Noter le paiement et la 2777
+- Ajouter un associé
 
 ## Écrans
 

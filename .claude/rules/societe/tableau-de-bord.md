@@ -75,6 +75,7 @@ Page d'arrivée de l'espace de la société : « À faire » de chaque compte (a
 - Changer vos fonctions et vos options
 - Prendre plus de factures
 - Mettre en service
+- Quitter PILIQI
 
 ## Écrans
 

@@ -27,6 +27,8 @@ paths:
 - Donner mon accord
 - Poser une question
 - Indiquer mon crédit de TVA
+- Noter une échéance
+- Noter le dépôt
 
 ## Tâches
 

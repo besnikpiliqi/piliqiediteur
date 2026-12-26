@@ -50,6 +50,7 @@ Devis de l’établissement (route `devis`) : création, états, envoi et lien, 
 - Imprimer un bon de livraison
 - Ajouter un produit
 - Ajouter un service
+- Envoyer par e-mail
 
 ## Écrans
 

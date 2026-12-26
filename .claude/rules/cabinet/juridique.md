@@ -39,6 +39,8 @@ Juridique des sociétés : approbation des comptes, décisions des associés, d�
 - Noter une distribution
 - Noter la 2777
 - Modifier les réglages
+- Noter le paiement et la 2777
+- Ajouter un associé
 
 ## Écrans
 

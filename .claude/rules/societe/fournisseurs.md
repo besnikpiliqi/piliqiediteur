@@ -53,6 +53,7 @@ Fiches des fournisseurs, propres à la société et partagées par ses établiss
 - Refuser
 - Enregistrer un compte
 - Copier l’IBAN
+- Importer
 
 ## Écrans
 

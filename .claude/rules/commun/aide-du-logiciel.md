@@ -23,6 +23,15 @@ La page « Aide et contact » de l’espace de la société, du panneau d’un �
 | Bouton | Écrans | Ce qu’il fait | Tables écrites | Règles |
 | --- | --- | --- | --- | --- |
 
+### Sans effet
+
+- Effacer la recherche
+- Importer la banque et classer chaque ligne
+- Déclarer votre TVA
+- Clôturer l’exercice
+- Faire sa comptabilité pas à pas Le guide que lit aussi votre client : quoi faire à chaque…
+- Écrire à l’éditeur
+
 ## Écrans
 
 | Écran | Pages de la maquette | Ce qu’il montre |

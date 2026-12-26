@@ -76,6 +76,7 @@ Produits de l’établissement (route `produits`) : fiches, stock, déclinaisons
 - Imprimer
 - Ajouter un composant
 - Ajouter un produit (casse)
+- Importer
 
 ## Écrans
 

@@ -32,6 +32,7 @@ Paie de la société : pièces de paie déposées, salariés, variables, sans ja
 - Noter le dépôt de la DSN
 - Préparer les pièces d’un salarié
 - Télécharger le ZIP
+- Déposer les pièces de paie
 
 ## Écrans
 

@@ -8453,7 +8453,8 @@
    "partie": "etablissement/equipe-de-l-etablissement",
    "question": "Que voit un vendeur dans PILIQI ?",
    "reponse": [
-    "Un vendeur voit seulement les pages permises par ses autorisations. Il ne voit et n’encaisse que ses propres factures, sauf avec l’autorisation « Voir celles de toute l’équipe »."
+    "Un vendeur voit seulement les pages permises par ses autorisations. Il ne voit et n’encaisse que ses propres factures, sauf avec l’autorisation « Voir celles de toute l’équipe ».",
+    "Les graphiques du tableau de bord ne se montrent jamais à un vendeur, même s’il voit les ventes de toute l’équipe."
    ],
    "etapes": [],
    "mots": [
@@ -8461,13 +8462,15 @@
     "menu",
     "confidentialité",
     "chiffre d’affaires",
-    "collègues"
+    "collègues",
+    "graphiques"
    ],
    "boutons": [],
    "fonction": null,
    "regles": [
     "TDB14",
     "ECR70",
+    "CEQ54",
     "CEQ55"
    ]
   },

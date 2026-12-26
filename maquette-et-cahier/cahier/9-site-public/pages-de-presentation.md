@@ -34,8 +34,8 @@ Chaque phrase est prête pour la page. Elle ne dit que ce que les règles tienne
 
 - « Chaque personne de votre équipe a son propre compte, avec ses droits, et se connecte avec son identifiant de 8 chiffres. »
   - Règle : « Comptes et équipe » (rôles, identifiant).
-- « Vos vendeurs n'ont pas besoin d'adresse e-mail : leur premier mot de passe, remis en main propre, ne sert que depuis un poste reconnu de l'établissement, jusqu'à ce qu'ils choisissent le leur. »
-  - Règle : « Comptes et équipe » (« Premier mot de passe », postes reconnus).
+- « Vos vendeurs n'ont pas besoin d'adresse e-mail : ils se connectent avec un identifiant de 8 chiffres et leur mot de passe. »
+  - Règle : CNX21, NOU45.
 - « Après des essais manqués, PILIQI fait patienter, sans jamais bloquer votre compte pour de bon. »
   - Règle : « Comptes et équipe » (« Les essais de connexion manqués font attendre, jamais bloquer pour de bon »).
 - « Chaque connexion vous montre la date de la précédente. »

@@ -30,6 +30,7 @@ Invitation d'un client par son SIREN et une adresse e-mail, avec les établissem
 | Bouton | Écrans | Ce qu’il fait | Tables écrites | Règles |
 | --- | --- | --- | --- | --- |
 | Envoyer pour signature | F9.4 | Le signataire signe la lettre de mission et l’envoie au client. | `lettres_mission` | EQC69 |
+| Cocher (mandats et accès) | F9.4 | Note le jour où le client donne l’accès à son espace professionnel ou le mandat SEPA des honoraires. | `dossiers_cabinet` | EQC88 |
 | Envoyer l’invitation | R13.3 | Envoie l’invitation du client à son adresse, après le mot de passe redonné. | `invitations_cabinet` | CAB44, CBS27 |
 | Accepter | R13.3, WC12 | Accepte la demande de lien : le lien naît avec les établissements et les autorisations proposés, et le dossier naît ou se relie, sans équipe. | `invitations_cabinet`, `liens_cabinet`, `autorisations_cabinet`, `etablissements_cabinet`, `dossiers_cabinet`, `relations_dossier`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements`, `users`, `exercices`, `demandes_documents`, `questions_dossier`, `questions_pieces`, `fils_messages`, `telechargements_documents`, `honoraires_a_facturer` | CAB43, CAB55, EQC61, EQC63, CAC88, CAB77 |
 | Refuser | R13.3, WC12 | Refuse la demande de lien : aucun lien ni dossier ne naît, et la société attend 7 jours avant de la renouveler. | `invitations_cabinet` | CAB43, CAB96 |

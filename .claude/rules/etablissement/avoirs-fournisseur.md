@@ -84,11 +84,12 @@ Avoirs reçus des fournisseurs (route `avoirs-fournisseur`) : saisie sur une fac
 
 - Achats et stock (ACS21) :
   - [ACS48] Un avoir fournisseur se crée à la main, depuis le menu « Avoirs fournisseur » ou depuis la fiche d'une facture d'achat (les avoirs reçus par la plateforme agréée y viendront aussi) (décision de Claude, option recommandée) :
-    - [ACS49] il ne porte que des lignes d'une facture d'achat validée de l'établissement, chacune liée à sa ligne d'achat, dans la limite de ce qui reste retournable et en stock ;
+    - [ACS49] il ne porte que des lignes d'une facture d'achat validée de l'établissement, chacune liée à sa ligne d'achat, dans la limite de ce qui reste retournable et en stock, et de son montant HT restant ;
     - [ACS50] il garde le n° de l'avoir du fournisseur, que l'écran demande, avec un avertissement sans refus quand il manque ;
-    - [ACS51] il porte la date du retour, qui date son mouvement de stock ; tant que la note d'avoir du fournisseur n'est pas reçue, il s'émet « Note d'avoir à recevoir », filtre de la liste des avoirs fournisseur : le stock sort, aucune TVA ne diminue (voir « Prix et TVA des achats ») ; « Noter la note d'avoir » y recopie ensuite le numéro, la date, jamais à venir, et la pièce de la note, ainsi que ses montants par taux, et l'avoir quitte ce filtre (décision de Claude) ;
+    - [ACS51] il porte la date du retour, qui date son mouvement de stock, ou la sienne sans retour ; tant que la note d'avoir du fournisseur n'est pas reçue, il s'émet « Note d'avoir à recevoir », filtre de la liste des avoirs fournisseur : le stock sort, aucune TVA ne diminue (voir « Prix et TVA des achats ») ; « Noter la note d'avoir » y recopie ensuite le numéro, la date, jamais à venir, et la pièce de la note, ainsi que ses montants par taux, et l'avoir quitte ce filtre (décision de Claude) ;
     - [ACS52] il ne modifie jamais la facture d'achat et s'inscrit au journal d'audit ; la fiche de la facture d'achat montre sous chaque ligne, en orange, ce qui en a été retourné et par quel avoir ;
-    - [ACS53] sur une ligne « Lot d'occasion », il rend la part pas encore inscrite au livre, sans mouvement de stock, ou un objet inscrit qu'il désigne, qui sort du stock avec une mention datée sur sa ligne du livre ; la facture que crée le livre de police ne reçoit aucun avoir.
+    - [ACS53] sur une ligne « Lot d'occasion », il rend la part pas encore inscrite au livre, sans mouvement de stock, ou un objet inscrit qu'il désigne, qui sort du stock avec une mention datée sur sa ligne du livre ; la facture que crée le livre de police ne reçoit aucun avoir ;
+    - [ACS116] « Avoir sans retour » (rabais, ristourne, escompte) : chaque ligne rend un montant HT, au plus le HT restant de sa ligne d'achat, sans quantité ; rien ne sort du stock ; il baisse le coût de ce qui reste en stock, la part des marchandises déjà vendues étant un rabais obtenu ; un retour fait après lui se compte rabais déduit ; il ne vise ni un achat du dépôt-vente ni une ligne « Lot d'occasion » (décision de Claude, option recommandée).
 
 ### Prix et TVA des achats
 

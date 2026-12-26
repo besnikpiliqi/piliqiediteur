@@ -74,5 +74,5 @@ Séjours ouverts d’un établissement « Hébergement » : ouvrir un séjour, m
     - [HCL55] La caisse de l'établissement y ajoute une consommation par « Mettre sur la chambre », au lieu de l'encaisser ; une ligne ajoutée ne s'efface jamais : elle s'annule par une ligne tracée, inscrite au journal des événements (voir « Caisse et clôtures »).
     - [HCL56] « Imprimer la note provisoire » imprime les lignes du séjour, sans valeur de ticket ni de facture.
     - [HCL57] Au départ, « Facturer le séjour » émet un seul ticket ou une seule facture, aux prix notés sur le séjour : les nuitées, les consommations et la taxe de séjour, chaque ligne calculée une seule fois à l'émission, comme toute vente ; le séjour se ferme alors.
-    - [HCL58] Le ticket Z compte à part les séjours en cours et leur total provisoire, hors chiffre d'affaires (voir « Caisse et clôtures », « Contenu d'une clôture »).
+    - [HCL58] Le ticket Z compte à part les séjours en cours, sans celui d'une facture au brouillon, et leur total provisoire, hors chiffre d'affaires (voir « Caisse et clôtures », « Contenu d'une clôture »).
     - [HCL59] Un séjour encore ouvert le lendemain de son départ prévu passe dans l'« À faire » de l'établissement.

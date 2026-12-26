@@ -135,7 +135,7 @@ Demande du lien (SIREN, type d’activité, adresse et mot de passe du propriét
     - [INS90] Le premier mois va du jour de la validation à la veille du même quantième du mois suivant et suit les règles de l'année payée, sans ses 15 % de moins (hausse, retrait, jours payés et non servis) ; les jours d'après se paient sur la facture de leur mois civil.
     - [INS91] Une carte paie aussitôt ; un prélèvement réussit quand la banque l'a réglé, quelques jours après : jusque-là, la page dit « Paiement en cours : votre courrier part dès qu'il est reçu. », l'espace reste ouvert et « S'abonner » ne se montre plus. Un paiement refusé ne prend pas le SIREN et n'envoie rien ; la société recommence.
     - [INS92] Un paiement dont le SIREN vient d'être pris par une autre société est rendu aussitôt en entier, sans facture, avec le refus du SIREN déjà pris.
-    - [INS93] Une inscription close faute de code, ou refusée par l'éditeur, rend en entier le premier paiement, par un avoir, sur le moyen qui l'a payé (décision de l'éditeur).
+    - [INS93] Le premier paiement ne se rembourse pas quand le code n'est pas saisi, quelle qu'en soit la raison : la société écrit à l'éditeur, qui suit son courrier avec elle. L'écran qui paie, la page « Vérification », la page « Inscription close » et leurs e-mails le disent (décision de l'éditeur). Une inscription que l'éditeur refuse lui-même rend ce paiement en entier, par un avoir, sur le moyen qui l'a payé (C. civ., art. 1229 et 1352).
 
 ### Comptes et équipe
 

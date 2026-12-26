@@ -42,7 +42,7 @@ Documents de vente communs au ticket, à la facture, à l’avoir et au devis : 
     - [DOC40] Une facture ou un ticket fait hors de la caisse la porte : un jour ou, pour une prestation de plusieurs jours, une période (« du … au … »).
     - [DOC41] Elle est saisie à côté de la nature de l'opération, obligatoire pour une livraison intracommunautaire, signée à l'émission et imprimée (« Date de la livraison ou de la prestation : … ») quand elle n'est pas le jour de l'émission (art. 242 nonies A de l'annexe II au CGI).
     - [DOC42] Une facture rectificative imprime toujours celle de la facture qu'elle rectifie, à défaut le jour de son émission.
-    - [DOC43] Un devis peut noter une date prévue, qu'il imprime et que la facture tirée du devis reprend. Une facture née d'un ticket porte la date du ticket (voir « Transformer un ticket en facture »).
+    - [DOC43] Un devis peut noter une date prévue, ou une période (« du … au … ») pour une prestation de plusieurs jours, qu'il imprime et que la facture tirée du devis reprend. Une facture née d'un ticket porte la date du ticket (voir « Transformer un ticket en facture »).
   - [DOC52] Identité imprimée :
     - [DOC53] L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative, sauf dans un établissement « Chantiers », où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
     - [DOC54] Le capital social est imprimé quand il est renseigné, avec la mention « à capital variable » le cas échéant.

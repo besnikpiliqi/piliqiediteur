@@ -88,5 +88,5 @@ Relances des factures impayées (route `reglages/relances`) : réglage des relan
 ### E-mails, journal d'audit, téléchargements, fichiers reçus
 
 - E-mails (EAF14) :
-  - [EAF18] Les relances partent dans l'ordre, chacune pas avant son délai, en respectant l'écart entre deux relances ; chaque relance a son texte, que PILIQI propose et que l'établissement change dans « Relances » (1 000 caractères au plus) (décision de Claude).
+  - [EAF18] Les relances partent dans l'ordre, chacune pas avant son délai, en respectant l'écart entre deux relances ; chaque relance a son texte, que PILIQI propose et que l'établissement change dans « Relances » (1 000 caractères au plus) (décision de Claude). Une facture dont le chèque est revenu impayé et une facture à une entité publique ont chacune leur texte, à la place de celui du délai.
   - [EAF19] Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche « Relancer aussi les particuliers » ; une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
